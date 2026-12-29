@@ -263,7 +263,7 @@ export default function VisitorForm({ mode = 'create', visitor = null }) {
             onChange={(e) => handleChange('mobileNumber', e.target.value)}
             onBlur={() => handleBlur('mobileNumber')}
           />
-          {!readOnly && <p className="hint" id="mobileNumber-hint">10 to 15 digits, optional leading +.</p>}
+          {!readOnly && <p className="hint" id="mobileNumber-hint">10 digits, optional leading +.</p>}
           {fieldError('mobileNumber')}
         </div>
 
